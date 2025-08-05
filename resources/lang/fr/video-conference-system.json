@@ -1,0 +1,23 @@
+{
+    "banner_section_heading": "Un système de vidéoconférence innovant",
+    "banner_section_subheading": "Vous pouvez utiliser notre système de vidéoconférence pour des appels vidéo standards, des entretiens, des salles de classe virtuelles et de nombreuses autres fonctionnalités.",
+    "sign_up_button": "Inscription",
+    "contact_button": "Contact",
+
+    "section_description": "Que ce soit pour un entretien d'embauche, pour se connecter avec un autre utilisateur, ou pour créer une classe virtuelle, notre système de vidéoconférence permet une communication efficace. Voici pourquoi vous devriez choisir cette plateforme pour vos vidéoconférences :",
+    "feature_record_videos_title": "Enregistrez vos vidéos",
+    "feature_record_videos_description": "Vous pouvez enregistrer vos vidéoconférences et les regarder directement sur notre plateforme, avec la possibilité de les télécharger également. Vos vidéos seront compressées et stockées sur notre serveur sans compromettre la qualité.",
+    "feature_video_tickers_title": "Tickers vidéo",
+    "feature_video_tickers_description": "Si vous avez besoin d'afficher des informations pendant votre appel vidéo, vous pouvez ajouter du texte au ticker en bas de la fenêtre de vidéoconférence. Le texte défilera de gauche à droite en boucle, et vous pourrez afficher n'importe quel message de votre choix. De plus, vous pouvez créer un ticker de texte séparé qui apparaîtra sur votre vidéo enregistrée.",
+    "feature_waiting_page_title": "Page d'attente",
+    "feature_waiting_page_description": "Avant de rejoindre l'appel, vos invités attendront dans une salle d'attente virtuelle. Vous pouvez personnaliser l'interface de la page d'attente, y compris des options telles que l'activation ou la désactivation du chat, la possibilité pour les invités sans compte de rejoindre, et la sélection d'une image ou d'une vidéo de fond.",
+
+    "section_title": "Paramètres d'enregistrement avancés",
+    "section_description2": "Il existe de nombreux paramètres avancés que vous pouvez choisir pour enregistrer vos appels vidéo, que ce soit pour des réunions régulières, des entretiens d'embauche ou des salles de classe virtuelles.",
+    "feature_watermarks_title": "Filigranes",
+    "feature_watermarks_description": "Vous pouvez choisir d'ajouter un logo en filigrane à vos vidéos. Il y a une option pour télécharger une icône et sélectionner sa position sur la vidéo une fois enregistrée.",
+    "feature_interface_layout_title": "Interface et mise en page",
+    "feature_interface_layout_description": "Vous pouvez également choisir l'interface et la mise en page pour la vidéo enregistrée. L'enregistrement peut être configuré pour afficher uniquement l'écran du présentateur ou inclure les écrans des autres participants. Dans le cas d'un entretien d'embauche, vous pouvez choisir d'enregistrer uniquement l'écran du candidat ou celui de l'intervieweur et du candidat.",
+    "feature_selective_recording_title": "Enregistrement sélectif",
+    "feature_selective_recording_description": "Si vous animez une salle de classe, un examen ou un appel de travail important, vous avez la possibilité d'enregistrer à la fois les écrans et les webcams de vos invités. Après l'appel, les vidéos de tous les participants seront disponibles dans la section vidéo de votre profil, où vous pourrez les visionner ou les télécharger."
+}

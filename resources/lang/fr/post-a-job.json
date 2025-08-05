@@ -1,0 +1,26 @@
+{
+    "post_jobs_on_our_platform": "Publiez des offres d'emploi sur notre plateforme",
+    "discover_how_to_post_job": "Découvrez comment vous pouvez publier une offre d'emploi sur notre nouvelle plateforme. En tant qu'employeur ou recruteur, notre plateforme peut vous aider à trouver les meilleurs talents dans les plus brefs délais.",
+    "advantages_of_posting_job": "Il y a plusieurs avantages à publier votre offre d'emploi sur notre nouvelle plateforme en tant qu'employeur ou recruteur :",
+    "sign_up": "S'inscrire",
+    "contact": "Contact",
+
+    "advanced_filters": "Filtres avancés",
+    "control_applications": "Utilisez nos filtres avancés pour contrôler qui peut postuler et interagir avec vous. Nos filtres offrent un large éventail de critères.",
+    "specific_area_applications": "Vous pouvez choisir de n'autoriser que les personnes vivant dans une zone spécifique à postuler à votre offre d'emploi.",
+    "completed_online_tests": "Vous pouvez choisir de n'autoriser que les personnes ayant réussi l'un de nos tests en ligne à postuler à votre offre d'emploi. Découvrez tous nos examens ici.",
+    "language_tests": "Vous pouvez également ajouter ce filtre pour garantir que seuls les candidats ayant réussi l'un de nos tests de langue peuvent postuler à votre emploi. Nos tests de langue fonctionnent comme nos autres tests de compétence. Le site enregistre à la fois la caméra et l'écran des candidats pendant l'examen.",
+    "automatic_interview": "Ce filtre exige que les candidats souhaitant postuler à cette offre d'emploi aient complété l'entretien automatique du site.",
+    "age_filter": "Ce filtre n'autorise que les candidats d'un certain âge à postuler à votre offre d'emploi.",
+    "ethnicity_filter": "Ce filtre vous permet de choisir quelle ethnie peut postuler à votre offre d'emploi, ce qui peut être utile si vous cherchez à recruter un groupe minoritaire spécifique.",
+    "identity_verification": "Ce filtre utile permet uniquement aux individus ayant leur identité vérifiée par WorkFrater de postuler à votre offre d'emploi. Pour être vérifié, le site nécessite une carte d'identité valide avec photo, nom, âge et adresse. Lorsque quelqu'un postule, vous pourrez voir sa carte d'identité.",
+
+    "further_options": "Options supplémentaires pour vos offres d'emploi",
+    "further_options_description": "Cette plateforme dispose d'options supplémentaires qui peuvent vous permettre de choisir les meilleurs candidats.",
+    "retake_test": "Vous pouvez exiger que toute personne postulant à votre offre d'emploi repasse un test de votre choix. Même si un candidat a déjà passé un test, vous pouvez lui demander de le refaire spécifiquement pour votre offre d'emploi. Une fois que le candidat a terminé le test, la vidéo de son test sera disponible sur votre page d'offre d'emploi. Un rapport PDF de l'examen sera également disponible pour vous télécharger.",
+    "setup_interview_video": "Vous pouvez configurer votre propre vidéo d'entretien en entrant vos questions, que le site affichera et lira pendant l'entretien. La vidéo sera également disponible sur votre page d'offre d'emploi.",
+
+    "other_options_title": "Nous avons d'autres options pour vous",
+    "other_options_description_1": "Vous pourriez vouloir que des personnes qui ne sont pas inscrites sur WorkFrater postulent à votre offre d'emploi. Dans ce cas, nous avons des options pour vous accommoder. La plateforme comprend une option pour envoyer un lien par e-mail de votre offre d'emploi au candidat que vous souhaitez.",
+    "other_options_description_2": "Le candidat recevra un e-mail avec votre offre d'emploi, y compris des liens vers les tests en ligne et l'entretien requis pour le poste. Il pourra compléter ces tests et l'entretien comme s'il était inscrit sur WorkFrater. Leurs résultats de test, ainsi que les vidéos de leurs tests et examens, seront visibles pour vous."
+}

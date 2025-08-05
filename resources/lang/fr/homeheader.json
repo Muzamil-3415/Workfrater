@@ -1,0 +1,19 @@
+{
+    "home": "Maison",
+    "network": "Réseau",
+    "jobs": "Emplois",
+    "exams": "Examens",
+    "interview":"Entretien",
+    "inbox": "Boîte de réception",
+    "alert": "Alerte",
+    "post job": "Publier une offre d'emploi",
+    "job offers": "Offres d'emplois",
+    "messages": "Messages",
+    "account": "Compte",
+    "setting": "Paramètre",
+    "privacy": "Confidentialité",
+    "help and support": "Aide et soutien",
+    "logout": "Se déconnecter",
+       "videocall": "appel vidéo",
+    "audiocall":"appel audio"
+}

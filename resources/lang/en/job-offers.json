@@ -1,0 +1,18 @@
+{
+    "growing_number_of_job_offers": "A growing number of job offers",
+    "job_seeker_or_employer": "Whether you're a job seeker or an employer looking for the right platform to post your job offer, WorkFrater is the ideal choice. The platform offers a range of groundbreaking new features.",
+    "sign_up": "Sign up",
+    "contact": "Contact",
+
+    "attract_employers_users": "We are doing everything we can to attract as many employers and users to the platform as possible. This new platform offers numerous advantages for both employers and users, including:",
+    "general_test_assessment": "General test assessment",
+    "general_test_assessment_description": "WorkFrater offers assessment tests across various fields to help you determine if candidates are qualified for your job offer. These tests cover areas such as programming languages, graphic design, 3D engines, and AI, to name a few. The number of available assessments on the platform is constantly expanding. A user can increase their chances of gaining visibility by completing more assessment tests and interviews. The more they engage, the more their profile will appear in search results and recommendations. While doing the exam, the website will record both the screen and webcam of the user and the video will be available on his profile.",
+    "programming_languages_assessment": "Programming languages assessment tests",
+    "programming_languages_assessment_description": "We understand that most employers will rely heavily on our assessment test system for programming languages, as it is crucial to accurately evaluate a candidate's qualifications in this field. Our platform includes assessments for various programming languages such as Java, C#, C++, Python, and more. Additionally, we offer advanced tests with virtual compilers, requiring users to write their own code to solve real-world problems. These tests may ask candidates to create methods, classes, or code to interface with databases, among other tasks. While doing the test, the website will record both his screen and webcam to prevent cheating.",
+    "automated_interviews": "Automated interviews",
+    "automated_interviews_description": "Users can complete automated interviews conducted by our AI, which will be recorded and made visible to potential employers. Users can select their field of work, and the AI will ask relevant questions. The recorded video will be featured on their profile, increasing their chances of catching the attention of recruiters or employers.",
+    "job_offer_interviews": "Job offer interviews",
+    "job_offer_interviews_description": "As an employer, you can enhance your job offer by adding an automated interview. Our AI will ask relevant questions to all candidates who apply, and the recorded interviews will be available on your job offer page.",
+    "candidate_filter": "Candidate filter",
+    "candidate_filter_description": "As an employer, you can save time by choosing who can contact you or apply to your job offer using the platform's filtering options. You can set filters such as geographical location, spoken language, completed assessment tests, and more to ensure that only candidates who meet your requirements can reach out or apply."
+}

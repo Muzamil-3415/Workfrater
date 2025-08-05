@@ -1,0 +1,25 @@
+{
+    "heading": "School and students pages",
+    "description": "Our platform provides a wide range of functionalities for your school and students. This page offers an overview of how you can use the platform to enhance online classrooms, attract employers seeking interns and candidates, and much more.",
+
+    "platform_support_text": "WorkFrater offers a comprehensive range of solutions to support your teachers and students, both in the classroom and when it's time for your graduating students to secure internships or launch their careers. Here is what the Platform offers:",
+
+    "online_classroom_heading": "Here is what we offer to school with online classrooms",
+    "controlled_classrooms_heading": "Controlled classrooms for teachers",
+    "controlled_classrooms_text1": "WorkFrater offers a comprehensive platform for video calls and online classrooms. Teachers can use this platform to create safe and controlled learning environments. The platform includes the ability to record both the screen and webcam of every student during a class session. These recordings are accessible for teachers to review and download as needed.",
+    "controlled_classrooms_text2": "This functionality is particularly valuable during assignments or exams, ensuring that students do not access websites that provide overly easy answers or solutions. Additionally, it helps prevent students from communicating with each other via messaging or social media apps during exams, maintaining the integrity of the evaluation process.",
+    "advanced_exam_heading": "Advanced online exam questions",
+    "advanced_exam_text1": "WorkFrater offers a robust set of features tailored for online exams. Teachers can create exams with questions accessible exclusively to students in their classroom. The platform supports various question types, including text-based responses, multiple-choice questions, and matching or association tasks. Teachers can also define a specific time frame during which the exam will be accessible.",
+    "advanced_exam_text2": "During the exam, the platform records both the webcam and the screen of each student taking the test. After the exam, teachers have access to these recordings, enabling them to review everything that occurred on the student’s screen as well as monitor the student and their surroundings simultaneously. This ensures a secure and transparent examination process.",
+    "other_capabilities_heading": "Other online capabilities",
+    "other_capabilities_text1": "The platform also allows teachers to fully record their lessons. Students can access these recorded lessons, along with previous ones, directly on the classroom page.",
+    "other_capabilities_text2": "The classroom page offers a variety of features, including a chat section for discussions, a file section where teachers and students can upload and share files, and a video section containing all the recorded lessons. This ensures students have access to all the resources they need for effective learning.",
+
+    "title": "Here is what we offer to schools seeking internship and employment opportunities for their students:",
+    "section_1_heading": "A section for internships and job seekers for your school",
+    "section_1_paragraph_1": "Your school page includes a section where a list of all students in your school seeking internships or employment opportunities can be displayed. When an employer or recruiter visits your page, they can navigate to this section to search for potential interns or job seekers.",
+    "section_1_paragraph_2": "Students listed in this section have the option to participate in an online interview, where they answer questions about their academic journey and prior professional experiences. The interview videos are locked by default, and if an employer wishes to view them, a message is sent to the student requesting authorization to grant access.",
+    "section_2_heading": "Employer/students interactions",
+    "section_2_paragraph_1": "Employers visiting your page can chat with and video call your students either individually or in the group. They can also utilize the various tests available on the site to assess the students' skills. Students can take these assessment tests, and as usual, the website will record both their screen and webcam during the process. The employer only needs to press a few buttons to send the test that he wants to the student.",
+    "section_2_paragraph_2": "After the exam is completed, an automatic PDF report is sent to the employer containing various relevant statistics about the exam. These include the time it took the student to complete each question, their scores, and other key metrics. This allows the employer to easily evaluate which students are sufficiently competent for an internship or a new job."
+}

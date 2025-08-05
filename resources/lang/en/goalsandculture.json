@@ -1,0 +1,30 @@
+{
+    "heading": "Goals and culture",
+    "subheading": "The short and long-term goals of WorkFrater and its culture.",
+
+    "founder_vision": "WorkFrater was founded by a young Rwandese-Canadian entrepreneur with the vision of revolutionizing the job market. His goal was to create a platform that transforms how employers conduct interviews and evaluate candidates. Recognizing the challenge of finding qualified talent, particularly in IT, he aimed to equip companies with tools to identify and select the most suitable candidates.",
+    "platform_goals": "He envisioned a platform that would blend simplicity with efficiency. Here are some key goals the WorkFrater team set for their platform:",
+
+    "online_tests_title": "Online tests",
+    "online_tests_description_1": "The platform would include a wide range of online tests to ensure that employers can find assessments suited to their specific needs. With just a few clicks, employers could integrate these tests into job postings or send them via automated emails directly to candidates. To maintain integrity, the platform would record both the candidate's webcam and screen activity, combining them into a single video. This approach allows employers to observe how candidates solve problems.",
+    "online_tests_description_2": "The platform also prioritizes test security, implementing numerous measures to prevent candidates from cheating. These safeguards ensure that employers can trust the integrity of the assessment process and be confident that candidates have not manipulated or bypassed the system.",
+    "online_tests_description_3": "The website offers a wide variety of tests, including programming languages, Adobe Suite software, Microsoft Office, 3D engines, and spoken languages.",
+
+    "automatic_interviews_title": "Automatic interviews",
+    "automatic_interviews_description_1": "The website features an advanced automated interview system that allows employers to learn about candidates before reviewing their CVs and conducting interviews. When creating an account or applying for a job, candidates can participate in an automated interview. The website will ask them questions while recording their responses. If the interview is part of a job offer, employers can set various parameters, such as the duration for each question and the nature of the questions.",
+    "automatic_interviews_description_2": "As mentioned previously, when creating their accounts, individuals can also undergo a general automated interview for employers who visit their profiles. Depending on their field of work, the website will pose relevant questions regarding their CV, education, and professional experiences. Any employer who visits their profiles will be able to view the video interview and download it.",
+    "social_media_title": "Social media functionalities",
+    "social_media_description": "WorkFrater is not just a job platform; it offers all the functionalities of a modern social media platform. Users can chat in real-time, video call each other, and record videos directly on the platform. They can also create posts, comment, and access all the other useful features of a social media platform.",
+    "video_call_system_title": "Advanced video call system",
+    "video_call_system_description_1": "Our platform features an advanced video call system that allows you to make video calls during chats or even when you are not logged into your account. You can create a video call room directly without logging in, and the website will provide you with a video call link that you can send to your guests.",
+    "video_call_system_description_2": "Additionally, you can personalize the waiting room of your video call by adding images, videos, and messages in a text ticker. You also have the option to enable or disable the chat functionality in your waiting room while your guests are waiting.",
+    "online_classrooms_title": "Online classrooms",
+    "online_classrooms_description_1": "Finally, we needed a platform that would provide teachers conducting online classes with a complete set of tools to teach their students. With more schools integrating online classes into their curriculum, we believe our platform is a great choice for these institutions, thanks to the advanced video call options it already offers.",
+    "online_classrooms_description_2": "Our online classrooms offer all the video call functionalities mentioned above, along with additional features designed to provide teachers and students with the best online experience during their classes.",
+    "online_classrooms_description_3": "Using our platform, teachers will be able to simultaneously record all students' webcams and screens during an online class. The videos will be saved, allowing teachers to monitor whether students have visited inappropriate websites or engaged in any other activities on their devices. In the waiting room of the class, teachers will also be able to upload relevant files for students to download.",
+    "online_classrooms_description_4": "The platform also provides functionalities that allow teachers to create and monitor online exams. Teachers can create questions in various formats, including multiple choice, text fields, and associations. While students are taking the exams, the website will record both their webcams and screens. This way, teachers can ensure that students are not using modern chatbots like ChatGPT or Grok, online messaging apps, or visiting inappropriate sites.",
+    "culture_title": "Culture",
+    "culture_description_1": "We take pride in our multicultural team. We are a group of young, ambitious professionals who aim to change the way employers select their candidates, how schools conduct online education, and how entrepreneurs present their projects to the world.",
+    "culture_description_2": "The founder of the company is of African origin, and many of his teammates were born outside Canada. As we expand, we aim to continue hiring individuals from diverse backgrounds. If you feel that our goals and culture align with your ambitions, you are welcome to send your CV and apply",
+    "apply_here": "here"
+}

@@ -1,0 +1,180 @@
+/*************************************
+    CONTAINER
+*************************************/
+@media only screen and (min-width: 1600px) {
+    .container {
+        min-width: 1530px;
+    }
+}
+
+/*************************************
+    FORM CONTROL FIELD
+*************************************/
+.form-control {
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+    -webkit-transition-timing-function: ease-in;
+    transition-timing-function: ease-in;
+    /* Chrome, Safari, Edge, Opera */
+    /* Firefox */
+}
+.form-control::placeholder {
+    color: #999;
+}
+
+.form-control:focus {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    border: 1px solid var(--secondary);
+}
+
+.form-control::-webkit-outer-spin-button,
+.form-control::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+.form-control[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.form-floating > label {
+    padding: 0.25rem 0.75rem;
+    font-size: 16px;
+    color: #999999;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: unset;
+    top: 13px;
+}
+
+.form-floating > .form-select {
+    padding-top: 1.425rem;
+    padding-bottom: 0.425rem;
+    cursor: pointer;
+}
+
+.form-control,
+.form-select {
+    background-color: #f5f8fc;
+    border-radius: 4;
+    height: 45px !important;
+    font-size: 16px;
+    border-color: #e5e5e5;
+    -webkit-transition: 0.3s;
+    font-size: 14px;
+    transition: 0.3s;
+    -webkit-transition-timing-function: ease-in;
+    transition-timing-function: ease-in;
+}
+.form-control:-internal-autofill-selected,
+.form-control:-internal-autofill-selected {
+    background-color: #f5f8fc !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    border: 1px solid var(--secondary);
+}
+
+@media only screen and (max-width: 1440px) {
+    .form-control,
+    .form-select {
+        height: 42px !important;
+        font-size: 14px;
+    }
+}
+
+.form-floating .form-control,
+.form-floating .form-select {
+    padding: 1.25rem 0.75rem 0.5rem !important;
+}
+
+textarea.form-control {
+    height: unset !important;
+    min-height: 50px;
+}
+
+.form-control {
+    padding: 0.5rem 0.75rem !important;
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+    -webkit-transition-timing-function: ease-in;
+    transition-timing-function: ease-in;
+}
+
+.form-control:focus {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    border: 1px solid var(--secondary);
+}
+
+.form-control[type="password"] {
+    padding-right: 2.5rem !important;
+}
+
+.form-control ~ .input-group-addon {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
+
+.form-control ~ .input-group-addon i {
+    color: #5f6368;
+}
+
+.form-select {
+    cursor: pointer;
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label,
+.form-floating > .form-select ~ label {
+    opacity: 1;
+}
+
+.form-floating > .form-control:not(:placeholder-shown),
+.form-floating > .form-select:not(:placeholder-shown) {
+    background-color: #fff;
+    border-color: var(--secondary);
+}
+
+.form-check {
+    text-align: left;
+}
+
+.form-check label {
+    font-size: 14px;
+}
+
+.form-check .form-check-input:checked {
+    background-color: var(--secondary);
+}
+
+.form-check .form-check-input:checked {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+.input-group .input-group-text {
+    background-color: var(--secondary);
+    color: #fff;
+    font-size: 14px;
+    border-color: var(--secondary);
+}
+
+.form-check-input ~ label {
+    display: inline !important;
+    margin-left: 4px;
+}
+
+/* Tabs */
+.nav-tabs .nav-link {
+    color: var(--primary);
+}
+.nav-tabs .nav-link.active {
+    color: var(--secondary);
+}

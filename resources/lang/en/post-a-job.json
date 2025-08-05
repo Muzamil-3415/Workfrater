@@ -1,0 +1,26 @@
+{
+    "post_jobs_on_our_platform": "Post jobs on our platform",
+    "discover_how_to_post_job": "Discover how you can post a job on our new platform. As an employer or recruiter, our platform can help you find the best talent in the shortest amount of time.",
+    "advantages_of_posting_job": "There are several advantages to posting your job offer on our new platform as an employer or recruiter:",
+    "sign_up": "Sign up",
+    "contact": "Contact",
+
+    "advanced_filters": "Advanced filters",
+    "control_applications": "Use our advanced filters to control who can apply and interact with you. Our filters offer a wide range of criteria.",
+    "specific_area_applications": "You can choose to allow only people who live in a specific area to apply to your job offer.",
+    "completed_online_tests": "You can choose to allow only people who have successfully completed one of our online tests to apply to your job offer. Discover all our exams here.",
+    "language_tests": "You can also add this filter to ensure that only candidates who have passed one of our language tests can apply to your job. Our language tests function like our other competency tests. The site records both the camera and the screen of the candidates during the exam.",
+    "automatic_interview": "This filter requires that candidates who wish to apply for this job offer must have completed the website's automatic interview.",
+    "age_filter": "This filter allows only candidates of a certain age to apply for your job offer.",
+    "ethnicity_filter": "This filter allows you to choose which ethnicity can apply to your job offer, which can be useful if you're looking to hire from a specific minority group.",
+    "identity_verification": "This useful filter allows only individuals who have their identity verified by WorkFrater to apply for your job offer. To get verified, the site requires a valid ID card with a photo, name, age, and address. When a person applies, you will be able to see their ID card.",
+
+    "further_options": "Further options for your job offers",
+    "further_options_description": "This platform has further options that can allow you to choose the best candidates.",
+    "retake_test": "You can require that anyone applying to your job offer retake a test of your choice. Even if a candidate has previously completed a test, you can ask them to redo it specifically for your job offer. Once the candidate has finished the test, the video of their test will be available on your job offer page. A PDF report of the exam will also be available for you to download.",
+    "setup_interview_video": "You can set up your own interview video by entering your questions, which the website will then display and read during the interview. The video will also be available on your job offer page.",
+
+    "other_options_title": "We have other options for you",
+    "other_options_description_1": "You might want people who are not signed up on WorkFrater to apply for your job offer. In this case, we have options to accommodate you. The platform includes an option to send an email link of your job offer to the candidate you want.",
+    "other_options_description_2": "The candidate will receive an email with your job offer, including links to the online tests and interview required for the position. They will be able to complete these tests and the interview as if they were registered on WorkFrater. Their test results, along with videos of their tests and exams, will be visible to you."
+}

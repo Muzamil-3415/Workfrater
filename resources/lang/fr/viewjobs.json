@@ -1,0 +1,17 @@
+{
+    "Posted": "Posté",
+    "Title": "Titre",
+    "Mode": "Mode",
+    "Schedule": "Horaire",
+    "Type": "Type",
+    "Duration": "Durée",
+    "Exam": "Examen",
+    "apply": "Postuler",
+    "Results":"Résultats",
+    "Update":"Mettre à jour",
+    "Job Offers":"Offres d'emploi",
+    "You are Already Applied For This Job": "Vous avez déjà postulé pour ce poste",
+    "Return to profile": "Retourner au profil",
+    "notapply":"You are not eligible for this job.",
+    "alreadyApply":"You have already applied for This Job."
+}

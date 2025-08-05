@@ -1,0 +1,30 @@
+{
+    "safe_and_large_number_of_assessment_tests": "Un grand nombre de tests d'évaluation sécurisés",
+    "workfrater_offers_a_wide_array_of_tests": "WorkFrater propose une large gamme de tests que vous pouvez fournir à vos candidats pour évaluer leurs qualifications, allant des compétences en programmation et en moteurs 3D aux logiciels de bureau Microsoft et bien d'autres.",
+    "explore_the_assessment_tests": "Explorez les tests d'évaluation",
+    "sign_up": "Inscrivez-vous",
+    "contact": "Contactez",
+
+    "figuring_out_the_qualifications_of_a_candidate": "Comprendre les qualifications d'un candidat",
+    "challenging_for_an_employer": "Il peut être difficile pour un employeur d'évaluer les qualifications d'un candidat uniquement sur la base d'un CV et d'un bref entretien. Même après plusieurs entretiens, un employeur peut encore avoir des doutes sur le fait que le candidat possède les qualifications nécessaires pour le poste.",
+    "how_can_candidates_cheat_during_online_tests": "Comment les candidats peuvent-ils tricher lors des tests en ligne",
+    "candidates_can_still_find_ways_to_cheat": "Même si une entreprise dispose de son propre système d'examen interne ou utilise des évaluations en ligne, les candidats peuvent toujours trouver des moyens de tricher. De nombreux employeurs comptent sur les tests en ligne pour évaluer les compétences de leurs candidats. Des plateformes comme LinkedIn et Indeed proposent de tels tests, mais il est souvent très facile pour les candidats de tricher et d'obtenir leurs badges.",
+    "using_modern_ai_chatbots": "Les candidats peuvent facilement tricher en utilisant des chatbots IA modernes comme ChatGPT ou en demandant de l'aide à une personne plus expérimentée pendant le test. Ils peuvent même partager leur écran via des plateformes comme Zoom ou Google Meet tout en complétant l'examen.",
+    "what_tools_workfrater_has_to_prevent_cheating": "Quels outils Workfrater a-t-il pour empêcher les candidats de tricher ?",
+    "workfrater_solution_to_assess_qualifications": "WorkFrater a développé une solution pour aider les employeurs à évaluer avec précision les qualifications d'un candidat. Voici les principaux points :",
+
+    "recording_screen": "Enregistrement de l'écran",
+    "screen_record_description": "Le site Web enregistrera l'écran du candidat pendant qu'il passe le test. Le site Web enregistrera l'ensemble de l'écran, pas seulement l'onglet du site Web. Vous saurez exactement ce que votre candidat a fait pendant toute la durée de l'examen.",
+    "recorded_webcam": "Webcam enregistrée",
+    "webcam_record_description": "Le site Web enregistrera également la webcam du candidat pendant le test. Si l'utilisateur déconnecte sa webcam, l'examen sera automatiquement annulé.",
+    "merging_two_videos": "Fusion des deux vidéos",
+    "merging_videos_description": "Notre plateforme fusionnera les deux vidéos en une seule, avec l'écran du test d'un côté et le flux de la webcam de l'autre. Les utilisateurs peuvent regarder la vidéo sur le site ou la télécharger.",
+    "analyzing_video": "Analyse de la vidéo",
+    "video_analysis_description": "Notre équipe examinera chaque vidéo, et si des anomalies sont détectées—comme l'utilisateur quittant le champ de vision de la webcam ou regardant ailleurs—l'examen sera annulé.",
+    "download_video_and_pdf": "Téléchargez votre vidéo et le pdf",
+    "download_video_pdf_description": "S'il n'y a pas d'anomalie, la vidéo sera disponible pour vous à regarder. Un fichier pdf sera également disponible sous la vidéo avec des statistiques sur l'examen.",
+
+    "our_assessments_tests": "Nos tests d'évaluation",
+    "detailed_list_info": "Pour une liste détaillée de tous nos tests d'évaluation, vous pouvez visiter la",
+    "following_page": "page suivante"
+}

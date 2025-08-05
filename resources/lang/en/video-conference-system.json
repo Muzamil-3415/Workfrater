@@ -1,0 +1,23 @@
+{
+    "banner_section_heading": "An innovative video conference system",
+    "banner_section_subheading": "You can use our video conferencing system for standard video calls, interviews, virtual classrooms, and many other features.",
+    "sign_up_button": "Sign up",
+    "contact_button": "Contact",
+
+    "section_description": "Whether it's for a job interview, connecting with another user, or creating a virtual class, our video conferencing system enables efficient communication. Here’s why you should choose this platform for your video conferences:",
+    "feature_record_videos_title": "Record your videos",
+    "feature_record_videos_description": "You can record your video conferences and watch them directly on our platform, with the option to download them as well. Your videos will be compressed and stored on our server without compromising quality.",
+    "feature_video_tickers_title": "Video tickers",
+    "feature_video_tickers_description": "If you need to display information during your video call, you can add text to the ticker at the bottom of the video conference window. The text will scroll from left to right in a loop, and you can display any message you choose. Additionally, you can create a separate text ticker that will appear on your recorded video.",
+    "feature_waiting_page_title": "Waiting page",
+    "feature_waiting_page_description": "Before joining the call, your guests will wait in a virtual waiting room. You can customize the interface of the waiting page, including options such as enabling or disabling chat, allowing guests without accounts to join, and selecting a background image or video.",
+
+    "section_title": "Advanced recording settings",
+    "section_description2": "There are numerous advanced settings you can choose to record your video calls, whether for regular meetings, job interviews, or virtual classrooms.",
+    "feature_watermarks_title": "Watermarks",
+    "feature_watermarks_description": "You can choose to add a watermark logo to your videos. There is an option to upload an icon and select its position on the video once it's recorded.",
+    "feature_interface_layout_title": "Interface and layout",
+    "feature_interface_layout_description": "You can also choose the interface and layout for the recorded video. The recording can be set to display only the presenter's screen or include the screens of other participants. In the case of a job interview, you can choose to record only the candidate’s screen or both the interviewer and the candidate.",
+    "feature_selective_recording_title": "Selective recording",
+    "feature_selective_recording_description": "If you are hosting a classroom, an exam, or an important work call, you have the option to record both the screens and webcams of your guests. After the call, the videos of all participants will be available in the video section of your profile, where you can watch or download them."
+}

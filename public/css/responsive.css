@@ -1,0 +1,352 @@
+/* .app-wrapper-container {
+    margin-left: auto;
+    margin-right: auto;
+}
+@media only screen and (min-width: 1921px) {
+    .app-wrapper-container {
+        max-width: 1920px;
+    }
+} */
+
+.app-wrapper-container {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media only screen and (min-width: 1201px) {
+    .app-wrapper-container {
+        max-width: 1200px;
+    }
+}
+
+@media only screen and (max-width: 1599.9px){
+    .all-avatars .contact-avatar{
+        margin-left: -33px;
+    }
+}
+
+@media only screen and (max-width: 1399.9px){
+    .advance-recording-card-banner{
+        min-height: 218px;
+    }
+}
+
+@media only screen and (max-width: 1366px) {
+    .workfrater-header-after-login .header-inner .header-center ul {
+        gap: 0 10px;
+    }
+
+    .workfrater-header-after-login .header-inner .header-center ul li a {
+        font-size: 14px;
+    }
+
+    .services-boxes-container .single-service-box .service-icon {
+        height: 60px;
+    }
+    .services-boxes-container .single-service-box {
+        width: 170px;
+        height: 170px;
+    }
+
+    .icons-boxes-container .single-icon-box .icon {
+        height: 60px;
+    }
+    .icons-boxes-container .single-icon-box {
+        width: 170px;
+        height: 170px;
+    }
+
+    /* header after login */
+    /* header after login end */
+}
+
+@media only screen and (max-width: 1199.9px) {
+
+    .row-with-left-sidebar .left-col,
+    .row-with-left-sidebar .right-col,
+    .row-with-left-sidebar .center-col {
+        height: calc(100vh - 72px);
+    }
+
+    .row-with-left-sidebar .center-col {
+        padding: 24px;
+    }
+
+    .profile-banner .cover-img-box {
+        height: 250px;
+    }
+    .commnader-grid .inner1,
+    .commnader-grid .inner3 {
+        width: 270px;
+    }
+    .construction-section .logo-box{
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media only screen and (max-width: 991.9px) {
+    body{
+        padding-bottom: 100px;
+    }
+    .workfrater-header-after-login .header-inner .header-left,
+    .workfrater-header-after-login .header-inner .header-right {
+        width: fit-content !important;
+    }
+
+    .workfrater-header-after-login .header-inner .header-center {
+        width: 0 !important;
+    }
+
+    .workfrater-header-after-login .header-inner .header-center nav {
+        position: fixed;
+        bottom: 16px;
+        left: 50%;
+        background: #fff;
+        width: 360px;
+        padding: 8px;
+        transform: translateX(-50%);
+        z-index: 1;
+        border-radius: 8px;
+        box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.3);
+    }
+
+    .workfrater-header-after-login .header-inner .header-center nav ul li {
+        flex: 1;
+    }
+    .workfrater-header-after-login .header-inner .header-center nav ul li a{
+        color: var(--primary) !important;
+    }
+    /* header after login */
+    .workfrater-header-after-login.workfrater-header-after-login .header-inner .header-center nav ul {
+        gap: 16px 8px;
+    }
+
+    .workfrater-header-after-login.workfrater-header-after-login .header-inner ul li a {
+        font-size: 9px !important;
+        padding: 4px;
+        border: 1px solid #dee2e6;
+        color: var(--primary);
+        display: block;
+        border-radius: 4px;
+    }
+    ul.header-list-after-login li a img{
+        filter: invert(0);
+    }
+    .workfrater-header-after-login .header-inner ul li a .nav-icon{
+        width: 22px;
+        height: 22px;
+    }
+
+    /* header after login end */
+
+    .row-with-left-sidebar .left-col,
+    .row-with-left-sidebar .right-col {
+        display: none;
+    }
+    .row-with-left-sidebar .center-col {
+        max-width: 767px;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .sidebar-profile-info-slide {
+        display: block;
+    }
+    .home-hero-section-title {
+        max-width: 100%;
+    }
+    .alternative-rows-container .single-row .content-box {
+        padding: 24px 16px;
+    }
+    .commnader-grid .inner1,
+    .commnader-grid .inner2,
+    .commnader-grid .inner3 {
+        width: 100%;
+    }
+    .profile-banner .profile-banner-content .content-header,
+    .profile-banner .profile-banner-content .content-footer {
+        padding: 0;
+    }
+    .profile-banner .profile-banner-content .content-footer .wf-nav-tabs{
+        justify-content: center;
+    }
+    .profile-banner .profile-banner-content .content-header .inner1,
+    .profile-banner .profile-banner-content .content-header .inner2 {
+        width: 100%;
+    }
+    .profile-banner .profile-banner-content .content-header .inner1 {
+        border-bottom: 0;
+    }
+    .profile-banner .profile-banner-content .content-header .inner2{
+        justify-content: center;
+        margin-top: 16px;
+    }
+    .profile-banner .profile-banner-content .content-header .profile-img-and-info-box .user-name-box {
+        width: 100%;
+        flex: unset;
+        text-align: center;
+    }
+    .profile-banner .profile-banner-content .content-header .profile-img-and-info-box {
+        justify-content: center;
+    }
+    .banner-section .banner-img{
+        max-width: 100%;
+    }
+
+    
+    .find-person-main-row .find-person-sidebar,
+    .find-person-main-row .find-person-main-content{
+        max-width: 100%;
+        width: 100%;
+    }
+    .find-person-main-row .find-person-sidebar{
+        padding-bottom: 12px;
+    }
+    .find-person-main-row .find-person-main-content{
+        padding-top: 12px;
+    }
+}
+
+@media only screen and (max-width: 767.5px) {
+    .wf-btn {
+        min-width: 100px;
+    }
+    .single-post .commnet-writing-area .inner2 {
+        width: 100px;
+    }
+    .single-post .commnet-writing-area .inner1 {
+        width: calc(100% - 100px);
+    }
+    .lcd-screen video {
+        position: absolute;
+        top: 7px;
+        right: 7px;
+        left: 7px;
+        width: calc(100% - 12px);
+    }
+    .post-creater-block .user-img-box,
+    .profile-avatar-box .img-box {
+        width: 50px;
+        height: 50px;
+    }
+    .post-creater-block .editor-box{
+        width: 100%;
+    }
+    .profile-avatar-box .user-info-box {
+        width: calc(100% - 50px);
+    }
+    .wf-card1 .wf-card1-header .header-left .img-box img,
+    .wf-card1 .wf-card1-header .header-right .img-box img {
+        width: 50px;
+        height: 50px;
+    }
+    .wf-card1 .wf-card1-header .header-left .img-box {
+        width: 50px;
+    }
+    .wf-card1 .wf-card1-header .header-left .content-box {
+        width: calc(100% - 66px);
+    }
+    .wf-card1 {
+        padding: 24px 16px;
+    }
+    .alternative-rows-container .single-row,
+    .alternative-rows-container .single-row:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+    .profile-banner .cover-img-box {
+        height: 200px;
+    }
+    .profile-banner .profile-banner-content .content-footer .wf-nav-tabs .nav-link{
+        font-size: 12px;    
+        font-weight: normal;
+        padding: 4px 8px;
+    }
+    .who-are-we-section video{
+        border-radius: 0;
+    }
+    .banner-section h1.stylish-heading:before{
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .filter-card{
+        min-height: 200px;
+    }
+    .virtual-classroom-banner-content-box{
+        background-color: rgba(255, 255, 255, 0.9);
+    }
+    .advance-recording-card-banner{
+        min-height: auto;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .form-box {
+        padding: 32px 24px !important;
+    }
+    .post-creater-block .editor-box .editor-box-action-col {
+        text-align: center;
+    }
+    .post-creater-block .editor-box .editor-box-action-col label {
+        width: 100%;
+    }
+    .construction-section{
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        background-size: 100% auto;
+    }
+    .construction-section > .container{
+        padding-top: 100px !important;
+    }
+    .construction-section > .container h2{
+        font-size: 46px;
+    }
+    .explore-assessment-btn{
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .lcd-screen video {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        left: 5px;
+        width: calc(100% - 10px);
+    }
+    .initial-screen {
+        background-position: left center;
+    }
+    .single-post .post-image-box > div {
+        height: 130px;
+    }
+    .row-with-left-sidebar .center-col {
+        padding: 24px 16px;
+    }
+    .services-boxes-container .single-service-box {
+        width: 150px;
+        height: auto;
+    }
+    .icons-boxes-container .single-icon-box {
+        width: 150px;
+        height: auto;
+    }
+    .wf-logo-slider .logo-box {
+        padding: 16px 32px 0;
+    }
+
+    .user-profile-dropdown-btn .dropdown-menu {
+        position: fixed !important;
+        inset: 0 0 0 0 !important;
+        transform: unset !important;
+        width: auto !important;
+    }
+}
+
+@media only screen and (max-width: 420px) {
+    .workfrater-header-after-login .header-inner .header-center nav {
+        width: calc(100% - 20px);
+    }
+    .sidebar-profile-info-slide {
+        width: calc(100% - 16px);
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "safe_and_large_number_of_assessment_tests": "A safe and large number of assessment tests",
+    "workfrater_offers_a_wide_array_of_tests": "WorkFrater offers a wide array of tests that you can provide to your job candidates to assess their qualifications, ranging from programming and 3D engine skills to Microsoft desktop software and many others.",
+    "explore_the_assessment_tests": "Explore the assessment tests",
+    "sign_up": "Sign up",
+    "contact": "Contact",
+
+    "figuring_out_the_qualifications_of_a_candidate": "Figuring out the qualifications of a candidate",
+    "challenging_for_an_employer": "It can be challenging for an employer to assess a candidate's qualifications based solely on a CV and a brief interview. Even after multiple interviews, an employer may still have doubts about whether the candidate possesses the necessary qualifications for the job.",
+    "how_can_candidates_cheat_during_online_tests": "How can candidates cheat during online tests",
+    "candidates_can_still_find_ways_to_cheat": "Even if a company has its own internal exam system or uses online assessments, candidates can still find ways to cheat. Many employers rely on online tests to evaluate their candidates' skills. Platforms like LinkedIn and Indeed offer such tests, but it’s often very easy for candidates to cheat and earn their badges.",
+    "using_modern_ai_chatbots": "Candidates can easily cheat by using modern AI chatbots like ChatGPT or by seeking help from a more experienced person during the test. They can even share their screen via platforms like Zoom or Google Meet while completing the exam.",
+    "what_tools_workfrater_has_to_prevent_cheating": "What tools Workfrater has to prevent candidates to cheat?",
+    "workfrater_solution_to_assess_qualifications": "WorkFrater has developed a solution to help employers accurately assess a candidate’s qualifications. Here are the main points:",
+
+    "recording_screen": "Recording screen",
+    "screen_record_description": "The website will record the candidate's screen while they are taking the test. The website will record the whole screen not just the tab of the website. You will exactly know what your candidate did during the whole duration of the exam.",
+    "recorded_webcam": "Recorded webcam",
+    "webcam_record_description": "The website will also record the candidate's webcam during the test. If the user disconnects their webcam, the exam will be automatically canceled.",
+    "merging_two_videos": "Merging the two videos",
+    "merging_videos_description": "Our platform will merge the two videos into one, featuring the screen with the test on one side and the webcam feed on the other. Users can watch the video on the site or download it.",
+    "analyzing_video": "Analysing the video",
+    "video_analysis_description": "Our team will review every video, and if any anomalies are detected—such as the user leaving the webcam's field of vision or looking away—the exam will be canceled.",
+    "download_video_and_pdf": "Download your video and the pdf",
+    "download_video_pdf_description": "If there is no anomaly, the video will be available for you to watch. A pdf file will also be available below the video with stats on the exam.",
+
+    "our_assessments_tests": "Our assessments tests",
+    "detailed_list_info": "For a detailed list of all our assessments tests, you can visit the",
+    "following_page": "following page"
+}

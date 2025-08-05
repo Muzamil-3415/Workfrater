@@ -1,0 +1,351 @@
+/***************************************
+    VARIABLES
+***************************************/
+:root {
+    --primary: #010930;
+    --secondary: #fca311;
+    --bodyTextColor: #212529;
+    --lightgrey: #e9ebee;
+    --lightgrey2: #e2e5e9;
+    --grey: #b0b3b8;
+    --white: #fff;
+    --black: #000;
+    --danger: #dc3545;
+    --success: #198754;
+}
+
+/***************************************
+    GLOBAL CSS
+***************************************/
+
+html {
+    scroll-behavior: smooth;
+}
+ul {
+    padding: 0;
+    margin: 0;
+}
+a,
+img {
+    transition: 0.3s;
+}
+img {
+    max-width: 100%;
+}
+
+/***************************************
+    UTILITIES
+***************************************/
+.section-padding {
+    padding: 50px 0;
+}
+
+.bg-cover-center {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.flex-center {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.white-box {
+    background-color: white;
+    border-radius: 10px;
+    -webkit-box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dee2e6;
+    padding: 16px;
+}
+
+.text-mini {
+    font-size: 12px;
+}
+.text-large {
+    font-size: 20px;
+}
+.text-x-large {
+    font-size: 24px;
+}
+.cursor-pointer {
+    cursor: pointer;
+}
+.no-decoration {
+    text-decoration: none !important;
+}
+
+.w-fit-content {
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+}
+.rounded-large {
+    border-radius: 10px;
+}
+
+.object-fit-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.decoration-underline {
+    text-decoration: underline;
+}
+
+.min-h-100vh {
+    min-height: 100vh;
+}
+.min-h-300px {
+    min-height: 300px;
+}
+.min-w-unset {
+    min-width: unset !important;
+}
+
+.no-list-style {
+    list-style-type: none;
+}
+
+.bg-attachment-fixed {
+    background-attachment: fixed;
+}
+
+.box-shadow {
+    -webkit-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-layout-fixed {
+    table-layout: fixed;
+}
+
+.normal-list {
+    padding: 0;
+    margin: 0;
+}
+.normal-list li {
+    list-style-type: none;
+    margin-bottom: 8px;
+}
+.normal-list li a {
+    text-decoration: none;
+}
+.normal-list li:last-child {
+    margin-bottom: 0;
+}
+
+.container-large {
+    max-width: 991px;
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container-medium {
+    max-width: 767px;
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container-small {
+    max-width: 576px;
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.line-clamp1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.no-bullets {
+    list-style-type: none;
+}
+
+.bulleted-list li {
+    position: relative;
+    padding-left: 30px;
+    list-style-type: none;
+    margin-bottom: 16px;
+}
+
+.bulleted-list li:before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    position: absolute;
+    top: 13px;
+    left: 4px;
+}
+
+.box-rounded-30px{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.box-rounded-30px:after{
+    display: none;
+}
+.box-rounded-40px{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.box-rounded-50px{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.box-rounded-30px img,
+.box-rounded-40px img,
+.box-rounded-50px img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.rounded-lg {
+    border-radius: 8px;
+}
+.rounded-x-lg {
+    border-radius: 16px;
+}
+.rounded-xx-lg {
+    border-radius: 24px;
+}
+
+.heading-with-left-border {
+    position: relative;
+    padding-left: 12px;
+    border-left: 3px solid var(--primary);
+}
+.heading-with-left-border.left-border-secondary {
+    border-color: var(--secondary);
+}
+.section-title-area {
+    margin-bottom: 48px;
+    max-width: 767px;
+}
+.section-title-area .description {
+    font-size: 18px;
+}
+
+.stylish-heading {
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 24px;
+}
+.stylish-heading:before {
+    content: "";
+    width: 150px;
+    height: 2px;
+    background-color: var(--secondary);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.stylish-heading.text-center:before {
+    left: 50%;
+    transform: translateX(-50%);
+}
+.upload-item-input{
+    position: absolute;
+    font-size: 50px;
+    opacity: 0;
+}
+/***************************************
+    TEXT COLORS
+***************************************/
+.text-primary {
+    color: var(--primary) !important;
+}
+.text-secondary {
+    color: var(--secondary) !important;
+}
+.text-lightgrey {
+    color: var(--lightgrey) !important;
+}
+.text-lightgrey2 {
+    color: var(--lightgrey2) !important;
+}
+.text-grey {
+    color: var(--grey) !important;
+}
+.text-black {
+    color: var(--black) !important;
+}
+.text-danger {
+    color: var(--danger) !important;
+}
+.text-success {
+    color: var(--success) !important;
+}
+
+/***************************************
+    BACKGROUND COLORS
+***************************************/
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+.bg-secondary {
+    background-color: var(--secondary) !important;
+}
+.bg-lightgrey {
+    background-color: var(--lightgrey) !important;
+}
+.bg-lightgrey2 {
+    background-color: var(--lightgrey2) !important;
+}
+.bg-grey {
+    background-color: var(--grey) !important;
+}
+.bg-black {
+    background-color: var(--black) !important;
+}
+.bg-danger {
+    background-color: var(--danger) !important;
+}
+.bg-success {
+    background-color: var(--success) !important;
+}

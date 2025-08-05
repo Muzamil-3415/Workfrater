@@ -1,0 +1,17 @@
+{
+    "heading": "Questions Générales",
+    "subheading": "Avez-vous des questions pour nous?",
+
+    "ask_anything": "Demandez-nous tout ce que vous voulez.",
+    "response_time": "Nous vous répondrons rapidement.",
+    "first_name": "Prénom",
+    "last_name": "Nom de famille",
+    "email": "Email",
+    "phone_no": "Numéro de téléphone",
+    "city": "Ville",
+    "country": "Pays",
+    "organization": "Organisation ou École",
+    "message": "Laissez votre message",
+    "submit": "Soumettre",
+    "contact_email_text": "Vous pouvez nous contacter directement par e-mail à"
+}

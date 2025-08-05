@@ -1,0 +1,19 @@
+{
+    "you_can_create_a_video_meeting_on_our_platform_without_logging_in": "Vous pouvez créer une réunion vidéo sur notre plateforme sans vous connecter :",
+    "create_an_instant_meeting": "Créer une réunion instantanée",
+    "join_a_meeting": "Rejoindre une réunion",
+
+    "use_our_platform_as_a_conference_and_classroom_tool": "Utilisez notre plateforme comme outil de conférence et de classe",
+    "platforms_like_google_meet_and_zoom": "Des plateformes comme Google Meet et Zoom ne répondent plus entièrement aux exigences d'une salle de classe ou d'une conférence en ligne moderne. En tant qu'enseignant ou présentateur, vous devez vous assurer que votre public ou votre classe reste attentif et concentré sur votre présentation.",
+
+    "why_use_our_platform": "Voici pourquoi vous devriez utiliser notre plateforme pour créer vos salles de classe et conférences en ligne de nouvelle génération",
+    "record_your_viewers": "Enregistrez vos spectateurs",
+    "record_participants": "Vous pouvez enregistrer à la fois l'écran et la webcam des participants pendant votre appel pour vous assurer qu'ils ne sont pas distraits. Cette fonctionnalité est particulièrement utile pour les cours scolaires et les examens en ligne.",
+    "in_video_files": "Fichiers en vidéo",
+    "create_documents_during_calls": "Vous pouvez créer des documents, tels que des sondages et des examens écrits, que vos participants doivent compléter pendant vos appels vidéo.",
+    "classrooms": "Salles de classe",
+    "create_virtual_classrooms": "Vous pouvez créer des salles de classe virtuelles avec des sections pour le stockage de fichiers, des vidéos enregistrées des appels précédents et des examens. Pendant vos cours en ligne, vous pouvez également enregistrer l'écran et la webcam de chaque étudiant. Les vidéos seront disponibles sur la page de votre enseignant.",
+    "online_exams": "Examens en ligne",
+    "create_online_exams": "Vous pouvez également créer des examens en ligne pour vos classes, en utilisant une variété de types de questions, tels que des champs de texte et des questions à choix multiples. Après que la classe ait terminé l'examen, vous recevrez un PDF avec les résultats de chaque étudiant et des statistiques pertinentes. Comme pour les salles de classe virtuelles, vous pouvez enregistrer les écrans et les webcams de tous les étudiants pendant l'examen.",
+    "read_more": "En savoir plus"
+}
